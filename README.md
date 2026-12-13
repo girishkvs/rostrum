@@ -153,6 +153,8 @@ another language, set `speech.model` to a multilingual model such as `small`, se
 Every command except `mcp` takes `--json`. `rostrum mcp` runs an MCP server over stdio; long steps run as jobs
 that your agent polls.
 
+[![girishkvs/rostrum MCP server](https://glama.ai/mcp/servers/girishkvs/rostrum/badges/score.svg)](https://glama.ai/mcp/servers/girishkvs/rostrum)
+
 **One-step installs** (the MCP server plus the agent skill):
 
 | Host | Install |
